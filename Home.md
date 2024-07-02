@@ -5,13 +5,13 @@
 ### Using a Paper server only
 Install the following plugins:
 * Pl-Hide-Pro
-* [ProtocolLib](https://ci.dmulloy2.net/job/ProtocolLib/lastBuild/)
+* [PacketEvents](https://github.com/retrooper/packetevents/releases) (Spigot version)
 * A permission manager (Luckperms)
 
 ### Using a Proxy like Bungeecord/Waterfall/Velocity
 Install the following plugins on the Proxy:
 * Pl-Hide-Pro
-* [Protocolize](https://www.spigotmc.org/resources/63778/) 
+* [PacketEvents](https://github.com/retrooper/packetevents/releases) 
 * A permission manager (Luckperms)
 
 Install `Pl-Hide-Pro on the Paper server as well`. 
