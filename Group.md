@@ -9,9 +9,9 @@ With the Bungeecord/Velocity plugin you can also choose on which servers the gro
 
 The "**commands**" **section** lists the commands that can either be blocked or executed exclusively. Listing subcommads is also possible:
 
-Example1 (**blacklist**): If you list "cmd test" it will block "cmd test" and its subargs ("cmd test <args>"), but it will not block "cmd" or "cmd help"
+Example1 (**blacklist**): If you list "cmd test" it will block "cmd test" and its subargs ("cmd test \<args>"), but it will not block "cmd" or "cmd help"
 
-Example2 (**whitelist**): If you list "cmd test" it will block "cmd" and "cmd help", but it will not block "cmd test" or "cmd test <args>".
+Example2 (**whitelist**): If you list "cmd test" it will block "cmd" and "cmd help", but it will not block "cmd test" or "cmd test \<args>".
 
 ## Tabcomplete
 
