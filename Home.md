@@ -14,7 +14,7 @@ Install the following plugins on the Proxy:
 * [PacketEvents](https://github.com/retrooper/packetevents/releases) 
 * A permission manager (Luckperms)
 
-Install `Pl-Hide-Pro on the Paper server as well`. 
+Install `Pl-Hide-Pro and PacketEvents on the Paper server as well`. 
  * **Enable** the `'proxy-mode'` option in the Pl-Hide-Pro configuration on the Paper server.
  * Restart the Paper server
 
