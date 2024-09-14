@@ -4,19 +4,32 @@
 
 ### Include API 
 
+Maven
 
 ```xml
 <repository>
-    <id>nononitas-public</id>
-    <url>https://repo.nononitas.eu:443/artifactory/nononitas-public</url>
+    <id>nononitas</id>
+    <url>https://repo.rafi67000.xyz/nononitas</url>
 </repository>
 
 <dependency>
     <groupId>eu.nononitas</groupId>
     <artifactId>pl-hide-pro-api</artifactId>
-    <version>NEWEST-VERSION</version>
+    <version>LATEST-VERSION</version>
     <scope>provided</scope>
 </dependency>
+```
+
+Gradle
+
+```
+maven {
+    url = uri("https://repo.rafi67000.xyz/nononitas")
+}
+```
+
+```
+implementation("eu.nononitas:pl-hide-pro-api:LATEST-VERSION")
 ```
 
 ### Events
