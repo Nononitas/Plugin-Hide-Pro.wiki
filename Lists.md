@@ -1,6 +1,6 @@
 ## What are lists?
 
-You will find a lists.yml inside the plugin folder. Inside the yml you can create lists like the example below
+You will find a lists folder inside the plugin folder. Inside the lists folder you can create yml files, whre you can create multiple lists like the example below
 
 ```
 homes:
