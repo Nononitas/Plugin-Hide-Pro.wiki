@@ -118,3 +118,7 @@ Now give the user the permissions plhide.group.bypass and plhide.unblock-plugin-
 
 ## **Tab completion with a space**
 If your tab a command that includes a space, like `command arg` (as one entry), you should represent it as `command%space%arg`. However, please note that this rule doesn't apply to commands with subcommands or arguments that have separate tab completions.
+
+## How to whitelist the command /!?
+
+Add this entry to the list `%!%`
