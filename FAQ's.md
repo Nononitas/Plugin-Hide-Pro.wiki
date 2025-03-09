@@ -18,10 +18,10 @@ You'll need to assign every group under "inherited-groups:". Meaning if you have
 
 
 
-## **How do my players get pl-hide group permissions?**
+## **How do my players get pl-hide group?**
 
-
-By default everyone gets the group "default" regardless of whether you assign it or not. Otherwise, you need to add the permission for example "**plhide.group.test**" to apply the group "Test". Be sure to not get confused with "pl-hide.group.test" as this could lead to failure.
+By default everyone gets the group "default" regardless of whether you assign it or not. Otherwise, you need to add the permission for example "**plhide.group.test**" to apply the group "Test". 
+If your player has * perms, they will get the group with the highest priority.
 
 ## **How to block a specific command?**
 
