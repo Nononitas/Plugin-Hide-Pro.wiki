@@ -4,9 +4,7 @@
 
 * [Home](Home)
 * [Groups explained](Group)
-  * [Commands](https://github.com/Nononitas/Plugin-Hide-Pro/wiki/Group#commands)
-  * [Tabcomplete](https://github.com/Nononitas/Plugin-Hide-Pro/wiki/Group#tabcomplete)
-  * [Groupmode](https://github.com/Nononitas/Plugin-Hide-Pro/wiki/Group#groupmode)
+  * [Commands/Tabcoplete](https://github.com/Nononitas/Plugin-Hide-Pro/wiki/Group#commandstabcomplete)
   * [Server](https://github.com/Nononitas/Plugin-Hide-Pro/wiki/Group#server)
   * [Inheritance](https://github.com/Nononitas/Plugin-Hide-Pro/wiki/Group#inheritance)
   * [Group merging](https://github.com/Nononitas/Plugin-Hide-Pro/wiki/Group#group-merging)
