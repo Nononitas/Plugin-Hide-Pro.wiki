@@ -9,14 +9,14 @@ With the Bungeecord/Velocity plugin you can also choose on which servers the gro
 
 Commands are **whitelisted by default**. Use the following syntax to manage allowed/blocked commands:  
 - List commands/subcommands to whitelist them.  
-- Use `!command` to explicitly block a command (negation).  
-- Use `*` to whitelist all commands, then block specific ones with `!`.  
+- Use `"!command"` to explicitly block a command (negation). **The quotation marks are necessary!**
+- Use `"*"` to whitelist all commands (**the quotation marks are necessary!**), then block specific ones with `!`.  
 
 **Negated entries take priority** over non-negated ones.  
 
 **Examples**:  
-- `cmd test` + `!cmd test admin`: Allows `/cmd test` but blocks `/cmd test admin`.  
-- `*` + `!warp`: Whitelists all commands except `/warp`. 
+- `cmd test` + `"!cmd test admin"`: Allows `/cmd test` but blocks `/cmd test admin`.  
+- `"*"` + `"!warp"`: Whitelists all commands except `/warp`. 
 
 ## Enabled Servers
 
