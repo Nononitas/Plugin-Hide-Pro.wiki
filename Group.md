@@ -5,28 +5,18 @@ Each group needs a different **groupname**.
 To add a specific group to a user, add the permission **plhide.group.{groupname}**. If a player has **2 groups** permissions, then the group is set depending on the **priority** (the higher the number, the higher the priority). If they have the same priority booth groups will be applied (they get merged)
 With the Bungeecord/Velocity plugin you can also choose on which servers the groups should be used.
 
-## Commands
+## Commands/Tabcomplete
 
-The "**commands**" **section** lists the commands that can either be blocked or executed exclusively. Listing subcommads is also possible:
+Commands are **whitelisted by default**. Use the following syntax to manage allowed/blocked commands:  
+- List commands/subcommands to whitelist them.  
+- Use `!command` to explicitly block a command (negation).  
+- Use `*` to whitelist all commands, then block specific ones with `!`.  
 
-Example1 (**blacklist**): If you list "cmd test" it will block "cmd test" and its subargs ("cmd test \<args>"), but it will not block "cmd" or "cmd help"
+**Negated entries take priority** over non-negated ones.  
 
-Example2 (**whitelist**): If you list "cmd test" it will block "cmd" and "cmd help", but it will not block "cmd test" or "cmd test \<args>".
-
-## Tabcomplete
-
-The "**tabcomplete**" section lists the commands that are either be removed or only visible in the tabcompletion. List subtabcompletions is also possible:
-
-
-Example1 (**blacklist**): If you list "cmd test" it will remove the subarg "test" and its subargs but not "cmd" itself. So "cmd help" will be visible.
-
-
-Example2 (**whitelist**): If you list "cmd test" it will remove all subargs except "test" and its subargs but not "cmd" itself. So "cmd help" not be visible
-
-## Groupmode
-
-The group mode decides whether the list is a blacklist or whitelist. By **default** the group mode is **whitelist**. If you want to change it to blacklist, you have to give the player a permission:
-For the commands it's **plhide.blacklist.commands** and for the tabcomplete it's **plhide.blacklist.tabcomplete**
+**Examples**:  
+- `cmd test` + `!cmd test admin`: Allows `/cmd test` but blocks `/cmd test admin`.  
+- `*` + `!warp`: Whitelists all commands except `/warp`. 
 
 ## Enabled Servers
 
@@ -68,8 +58,7 @@ Here you can add server names to have different commands/tabcomplete on differen
 ## Inheritance
 
 In the "**inherited-groups**" section you can add other groups.
-The commands and tab completion from the "inherited groups" will be added to this group. Note that the implemented groups **implement their implemented groups**!​
-So the inheritance is recursive means: if you have, for example, 3 groups: Default, Moderator, Admin. Moderator inherits from Default and Admin inherits from Moderator, then Admin also inherits the Default group, since Moderator inherits it 
+The commands and tab completion from the "inherited groups" will be added to this group. Inheritance is recursive (e.g., if Group A inherits Group B, which inherits Group C, Group A includes all Group B and Group C)
 
 ## Group merging
 
