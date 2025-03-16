@@ -7,7 +7,7 @@ For the **Velocity** plugin the command is **/plhide-velocity**
 | /plhide reload | Reloads the config | plhide.reload |
 | /plhide help| Additional information | - |
 | /plhide updatecheck| Checks if there is a newer version | plhide.reload |
-| /plhide check <playerName> | Retrieves information about the player, like group mode or current group | plhide.reload |
+| /plhide check <playerName> | Retrieves information about the player, like applied groups and inherited groups | plhide.reload |
 | /plhide updategroup <playerName> | Updates the group for the player | plhide.reload |
 | - | Displays the actual plugins | plhide.bypass.pl-message |
 | - | Assign a Pl Hide group | plhide.group.{groupname} |
