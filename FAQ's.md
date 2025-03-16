@@ -65,7 +65,7 @@ Same applies for the tabcompletion list
 
 ## **How to whitelist all commands at once?**
 
-To do this, simply add the `"*"` entry to the command/tabcompelte list.
+To do this, simply add the `"*"` entry to the commands/tabcompelte list.
 Note it has to be surrounded quotation marks!
 
 ## **Add all commands of a plugin automatically**
